@@ -17,6 +17,9 @@ The current plan is to use [Olimex ESP32-POE-ISO](https://www.olimex.com/Product
 ### pressure sensor
 
 For measuring the pressure, stainless steel pressure sensors will be used.
+
+The expected Pmax is below 12 bar, probably even below 10 bar (i.e. a sensor with a range up to 10 bar would be fine as long as it does not get damaged when that is temporarily exceeded).
+
 There are a few possibilities:
 * [dfrobot pressure sensor 16 bar (230 PSI)](https://www.komputer.de/zen/index.php?main_page=product_info&products_id=471) - these have a G1/4 thread and come with a G1/2 adapter. They can be sourced from the german shop with about 1 day of delivery time.
 * [Pressure sensors on AliExpress](https://www.aliexpress.com/item/*/33006708582.html) - these have a G1/8 thread and are available with practically every imagineable measurement range. They can be sourced with the usual extra-long delivery time from china.
@@ -34,7 +37,8 @@ The plan is to put this sensor in a thermowell (Tauchhuelse) into the water stre
 
 ### mounting
 
-FIXME Skizze
+first sketch of how it is intended to be mounted:
+[[https://github.com/poempelfox/camp-water-sensor/blob/master/doc/img/skizze-wasserdrucktempsensor1.jpg]]
 
 ### Misc
 

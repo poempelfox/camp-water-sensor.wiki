@@ -12,14 +12,14 @@ We hope to make graphs about that.
 
 ### main board
 
-The current plan is to use Olimex ESP32-POE-ISO as the main board. These can by powered in a number of ways, including standard POE or USB. They also have a builtin LiPo-charger and -connector, so you can simply attach a battery for battery backup. These can be sourced from Olimex with about 1 week of delivery time.
+The current plan is to use [Olimex ESP32-POE-ISO](https://www.olimex.com/Products/IoT/ESP32/ESP32-POE-ISO/) as the main board. These can by powered in a number of ways, including standard POE or USB. They also have a builtin LiPo-charger and -connector, so you can simply attach a battery for battery backup. These can be sourced from Olimex in Bulgaria with about 1 week of delivery time.
 
 ### pressure sensor
 
 For measuring the pressure, stainless steel pressure sensors will be used.
 There are a few possibilities:
-* [https://www.komputer.de/zen/index.php?main_page=product_info&products_id=471 dfrobot pressure sensor 16 bar (230 PSI)] - these have a G1/4 thread and come with a G1/2 adapter. They can be sourced from the german shop with about 1 day of delivery time.
-* [https://www.aliexpress.com/item/*/33006708582.html Pressure sensors on AliExpress] - these have a G1/8 thread and are available with practically every imagineable range. They can be sourced with the usual extra-long delivery time from china.
+* [dfrobot pressure sensor 16 bar (230 PSI)](https://www.komputer.de/zen/index.php?main_page=product_info&products_id=471) - these have a G1/4 thread and come with a G1/2 adapter. They can be sourced from the german shop with about 1 day of delivery time.
+* [Pressure sensors on AliExpress](https://www.aliexpress.com/item/*/33006708582.html) - these have a G1/8 thread and are available with practically every imagineable measurement range. They can be sourced with the usual extra-long delivery time from china.
 
 ### ADC
 
@@ -28,7 +28,13 @@ The ESP32-boards also have a 12 bit ADC onboard, but the quality of this ADC is 
 
 ### temperature sensor
 
-DS18B20 in Tauchhuelse
+A DS18B20 will probably be used as the temperature sensor. These are available enclosed in stainless steel casing from various sources.
+* [DS18B20 vergossen in Edelstahlhuelse](https://www.komputer.de/zen/index.php?main_page=product_info&products_id=202) - this one has the advantage that it is properly sealed, while practically all others use shrink wrap at the rear end which is not as durable and might be in the way.
+The plan is to put this sensor in a thermowell (Tauchhuelse) into the water stream.
+
+### mounting
+
+FIXME Skizze
 
 ### Misc
 

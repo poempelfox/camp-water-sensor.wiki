@@ -1,0 +1,37 @@
+# Welcome to the camp-water-sensor wiki!
+
+## Intro
+
+This is a project for building a water-pressure and -temperature sensor for chaos communication camp 2019.
+As water will be in short supply (the camp will use all the water that the
+pipe infrastructure there can deliver), it is expected that there will be
+clearly visible fluctuations in the water pressure during the day.
+We hope to make graphs about that.
+
+## Hardware
+
+### main board
+
+The current plan is to use Olimex ESP32-POE-ISO as the main board. These can by powered in a number of ways, including standard POE or USB. They also have a builtin LiPo-charger and -connector, so you can simply attach a battery for battery backup. These can be sourced from Olimex with about 1 week of delivery time.
+
+### pressure sensor
+
+For measuring the pressure, stainless steel pressure sensors will be used.
+There are a few possibilities:
+* [https://www.komputer.de/zen/index.php?main_page=product_info&products_id=471 dfrobot pressure sensor 16 bar (230 PSI)] - these have a G1/4 thread and come with a G1/2 adapter. They can be sourced from the german shop with about 1 day of delivery time.
+* [https://www.aliexpress.com/item/*/33006708582.html Pressure sensors on AliExpress] - these have a G1/8 thread and are available with practically every imagineable range. They can be sourced with the usual extra-long delivery time from china.
+
+### ADC
+
+An ADC is needed because the pressure sensor output a 0 - 4.5V voltage depending on the pressure.
+The ESP32-boards also have a 12 bit ADC onboard, but the quality of this ADC is somewhat questionable according to the Internet. It might be a good idea to use a dedicated ADC.
+
+### temperature sensor
+
+DS18B20 in Tauchhuelse
+
+### Misc
+
+## Software
+
+Yes!
